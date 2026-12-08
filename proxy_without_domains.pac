@@ -1,4 +1,4 @@
-// Generated on Mon, 07 Dec 2026 00:56:18 +0000
+// Generated on Tue, 08 Dec 2026 00:58:50 +0000
 // All routes redirects through the tunnel, except for traffic to IPs officially assigned to the Russian Federation (with the exception of some ip and domains).
 // Через туннель проходят все маршруты, за исключением трафика на IP-адреса официально закрепленных за РФ (за исключением некоторых ip и доменов).
 
